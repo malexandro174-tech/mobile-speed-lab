@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Мобильная скорость · Разбор промышленного каталога</title>
+<meta name="description" content="Два варианта страницы крана, пять пар замеров Lighthouse и проверка работы формы на пяти ширинах экрана.">
+<link rel="icon" href="data:,">
+<style>
+@font-face{font-family:Oswald;src:url(assets/Oswald_700Bold.ttf);font-weight:bold;font-display:swap}
+:root{--ink:#172a2c;--p:#f4f3ed;--t:#006953;--a:#ff6e39;--rule:#c9cfc5}
+*{box-sizing:border-box}body{margin:0;background:var(--p);color:var(--ink);font:16px/1.5 Arial,sans-serif}
+main,header,footer{max-width:1360px;margin:auto;padding:0 5vw}
+header,footer,.row,.links,.label,summary{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{height:83px;font-size:15px}
+.logo{display:flex;align-items:center;gap:12px;font-weight:bold}
+.logo i{display:block;width:40px;height:24px;transform:skew(-22deg);background:repeating-linear-gradient(90deg,var(--ink) 0 7px,transparent 7px 10px)}
+a{color:inherit;text-underline-offset:4px}button,a{cursor:pointer}a:hover{color:var(--t)}
+.eyebrow,.label,th,.tag{font:600 12px/1.4 'Courier New',monospace;text-transform:uppercase;letter-spacing:.045em}
+.eyebrow{display:flex;align-items:center;gap:10px}
+.eyebrow:before{content:"";width:10px;height:10px;background:var(--a)}
+h1,h2,.clock strong{font:700 clamp(46px,6.65vw,92px)/1.07 Oswald,'Arial Narrow',sans-serif;letter-spacing:-.043em;margin:0;text-wrap:balance}
+h1{margin:22px 0 20px}h1 span{display:block;color:var(--t)}
+p{max-width:57ch;margin:0;color:#465858;text-wrap:pretty}
+h2{font-size:clamp(35px,4.2vw,56px);margin:13px 0 20px}
+.hero,.compare{display:grid;grid-template-columns:1.04fr 1fr;gap:4vw;align-items:center;padding:46px 0 48px;border-top:1px solid var(--ink)}
+figure{margin:0;position:relative}
+figure img{display:block;width:100%;height:auto}
+figcaption{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--ink);color:#fff;padding:19px 22px}
+figcaption span{color:#d4dfd9;font-size:13px}figcaption b{font-size:17px}
+.links{margin-top:24px;justify-content:flex-start;flex-wrap:wrap}
+.links a{font-size:15px;font-weight:bold;padding:14px 20px;text-decoration:none;border:1px solid var(--ink)}
+.links a+a{color:white;background:var(--ink)}.links a:hover{color:white;background:var(--t)}
+.chart{background:var(--ink);color:var(--p);padding:clamp(22px,3vw,44px)}
+.chart .row{align-items:flex-end;flex-wrap:wrap}
+.chart h2{margin:0;font-size:clamp(25px,3.3vw,44px)}
+.chart p{color:#c3d0ce;font-size:14px;margin-top:8px}
+.clock{display:grid;grid-template-columns:90px 1fr 120px;gap:22px;align-items:center;margin-top:28px}
+.clock strong{font-size:38px;text-align:right;font-variant-numeric:tabular-nums}
+.rail{height:23px;background:repeating-linear-gradient(90deg,#314549 0 2px,transparent 2px 3%);border-bottom:1px solid #476163}
+.rail i{display:block;background:var(--a);height:100%}.fast .rail i{width:[[ratio]]%;background:#a2e3be}.fast strong{color:#a2e3be}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);margin:0 0 65px;background:#e4e8df}
+.metrics div{padding:24px 12px 25px 24px;border-right:1px solid #c1ccbf}
+dt{font-size:14px}dd{font:700 clamp(19px,2.1vw,30px)/1.35 Oswald,Arial,sans-serif;margin:6px 0 0}
+.compare{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:7vw;padding-block:60px}
+#view{position:relative;overflow:hidden;aspect-ratio:1440/922;background:#f6f5ef;outline:1px solid var(--rule);--pos:54%}
+#view img{position:absolute;top:0;left:0;width:100%}
+#right{clip-path:inset(0 0 0 var(--pos))}
+#view:after{content:'';position:absolute;inset:0 auto 0 var(--pos);width:2px;background:#ef5c23}
+#view.mobile{aspect-ratio:390/844;width:min(100%,315px);margin:auto}
+.range{display:block;cursor:ew-resize;width:100%;accent-color:var(--t);height:28px;margin:9px 0}
+button{color:inherit;background:transparent;border:1px solid currentColor;font-size:14px;padding:10px 12px}
+button[aria-pressed=true]{color:white;background:var(--t)}.switch{margin-top:20px;display:flex;gap:6px}
+ul{list-style:none;padding:0;margin:24px 0 0}li{padding-block:11px;border-top:1px solid var(--rule);font-size:15px}
+li:before{content:"+";font-weight:bold;color:var(--t);margin-right:12px}
+details{border-top:1px solid;padding-block:24px}
+summary{font-size:20px;font-weight:bold;cursor:pointer;list-style:none}summary:after{content:"+"}details[open] summary:after{content:"−"}
+.method{display:grid;grid-template-columns:1fr 1fr;gap:5vw;margin:22px 0}
+.method p{margin-bottom:13px}.method a{display:inline-block;margin-right:15px;margin-bottom:8px}
+table{width:100%;border-collapse:collapse;text-align:right;font-variant-numeric:tabular-nums}
+td,th{border-bottom:1px solid var(--rule);padding:8px 0}th:first-child{text-align:left}
+footer{padding-block:32px;font-size:14px;border-top:1px solid var(--rule);flex-wrap:wrap}
+@media(max-width:850px){.hero,.compare,.method{grid-template-columns:1fr}.hero{padding-block:28px;gap:24px}.metrics{grid-template-columns:1fr 1fr;margin-bottom:32px}.metrics div{padding:15px}h1{font-size:clamp(47px,9vw,67px)}.compare{padding-block:33px}.compare>div:first-child{order:2}.clock{grid-template-columns:54px 1fr 75px;gap:10px}.clock strong{font-size:25px}.rail{height:17px}.clock{margin-top:18px}.clock strong{white-space:nowrap}header{font-size:13px;height:69px}.logo i{width:28px}.links{gap:9px}.links a{font-size:14px;padding:13px}.label,.eyebrow{font-size:11px}.tag{display:none}figcaption{padding:13px}figcaption b{font-size:15px}.method{gap:15px}body{font-size:15px}th{font-size:10px}summary{font-size:17px}.chart h2{line-height:1.25}footer{padding-block:18px}}
+@media(max-width:370px){.links a{font-size:13px;padding:10px}.logo i{display:none}.metrics div{padding:12px 8px}dt{font-size:12px}.clock{gap:6px}.chart{padding:14px}.eyebrow{letter-spacing:0}}
+</style></head>
+<body><header><span class="logo"><i></i>Мобильная скорость</span><span class="tag">Инженерный разбор &nbsp;/&nbsp; 01</span><a href="#method">Как измеряли</a></header>
+<main>
+<section class="hero"><div>
+<div class="eyebrow">Промышленный каталог · Демо</div>
+<h1>Тот же кран.<span>На [[saved]]&nbsp;с быстрее.</span></h1>
+<p>На телефоне каталог загружал все изображения в полном размере. После оптимизации браузер получает изображение под свой экран. Сравните две версии одной страницы и попробуйте собрать заявку.</p>
+<div class="links"><a href="before/">До оптимизации</a><a href="after/">После оптимизации</a></div>
+</div>
+<figure><img src="assets/bridge-1280.webp" width="1280" height="800" alt="Модель оранжевого двухбалочного крана"><figcaption><b>РИГЕЛЬ / РМ-12,5</b><span>Учебная модель</span></figcaption></figure>
+</section>
+<section class="chart">
+<div class="row"><h2>Когда виден основной контент</h2><span class="eyebrow">LCP · медиана 5 запусков</span></div>
+<p>Lighthouse, мобильный профиль. Замеры сделаны на локальной копии демонстрационного каталога.</p>
+<div class="clock"><span>До</span><div class="rail"><i></i></div><strong>[[l1]] с</strong></div>
+<div class="clock fast"><span>После</span><div class="rail"><i></i></div><strong>[[l2]] с</strong></div>
+</section>
+<dl class="metrics">
+<div><dt>Загрузка, −[[bw]]%</dt><dd>[[b1]] → [[b2]] КБ</dd></div>
+<div><dt>Первый контент, FCP</dt><dd>[[f1]] → [[f2]] с</dd></div>
+<div><dt>Сдвиг вёрстки, CLS</dt><dd>[[c1]] → [[c2]]</dd></div>
+<div><dt>Баллы Lighthouse</dt><dd>[[s1]] → [[s2]] из 100</dd></div>
+</dl>
+<section class="compare">
+<div>
+<div id="view"><img id="left" src="docs/before-1440.jpg" alt="Снимок исходной страницы" loading="lazy"><img id="right" src="docs/after-1440.jpg" alt="Снимок после оптимизации" loading="lazy"></div>
+<input class="range" aria-label="Граница до и после" type="range" min="0" max="100" value="54">
+<div class="label"><span>До</span><span>Сдвиньте границу</span><span>После</span></div>
+</div>
+<div><span class="eyebrow">Визуальная проверка</span><h2>Что сохранилось</h2>
+<p>На пяти ширинах экрана совпали положение и размер 16 элементов. Ползунок показывает реальные снимки. Разница в сжатии заметна только в деталях изображений.</p>
+<div class="switch"><button data-size="1440" aria-pressed="true">Компьютер</button><button data-size="390" aria-pressed="false">Телефон</button></div>
+<ul><li>Навигация по разделам и меню</li><li>Выбор узлов по назначению</li><li>Проверка полей, сборка и скачивание заявки</li></ul></div></section>
+<details id="method" open><summary>Методика и десять замеров</summary>
+<div class="method"><div>
+<p>Для каждой версии выполнил пять запусков Lighthouse 13.8 в отдельных экземплярах Chromium 158, чередуя порядок. Сравнил медианы. Мобильный профиль 412 × 823, симуляция сети 1,64 Мбит/с, задержка 150 мс, замедление процессора в 4 раза.</p>
+<p>В исходной версии телефон загружал JPEG главного изображения весом [[imgA]] КБ. Теперь для этого экрана подходит WebP весом [[imgB]] КБ. Главный кадр получает приоритет, остальные загружаются по мере приближения. Скрипт формы больше не прерывает разбор страницы.</p>
+<p>Это лабораторный пример с вымышленным брендом. Результат на другом сайте зависит от контента, сервера и сети.</p>
+<a href="metrics/lighthouse.json">Все измерения</a><a href="metrics/ui.json">Результаты проверки интерфейса</a><a href="https://github.com/malexandro174-tech/mobile-speed-lab/blob/main/docs/editor.md">Памятка редактору</a>
+</div>
+<div><table><thead><tr><th>Пара</th><th>LCP до, мс</th><th>После, мс</th><th>Баллы до / после</th></tr></thead><tbody>[[rows]]</tbody></table></div></div></details>
+</main><footer><span>Александр Морозов · Декабрь 2026</span><a href="https://github.com/malexandro174-tech/mobile-speed-lab">Исходный код и тесты →</a></footer>
+<script>
+const view=document.querySelector('#view');
+document.querySelector('.range').oninput=e=>view.style.setProperty('--pos',e.target.value+'%');
+const sizes=document.querySelectorAll('[data-size]');
+sizes.forEach(b=>b.onclick=()=>{
+  sizes.forEach(el=>el.setAttribute('aria-pressed',String(b===el)));
+  const size=b.dataset.size;
+  view.classList.toggle('mobile',size==='390');
+  document.querySelector('#left').src='docs/before-'+size+'.jpg';
+  document.querySelector('#right').src='docs/after-'+size+'.jpg';
+});
+document.querySelector('header a').onclick=()=>document.querySelector('details').open=true;
+</script></body></html>

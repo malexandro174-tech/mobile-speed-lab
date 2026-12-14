@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>РИГЕЛЬ · Двухбалочный мостовой кран РМ-12,5</title>
+<link rel="icon" href="data:,">
+<link rel="preload" href="../assets/Oswald_700Bold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="../assets/catalog.css">
+<script defer src="../assets/catalog.js"></script>
+</head>
+<body>
+<header><a href="#model" class="brand"><i></i>РИГЕЛЬ</a><span class="division">Подъёмные<br>системы</span>
+<button id="menu" aria-expanded="false" aria-controls="sections">Меню ☰</button>
+<nav id="sections"><a href="#model">Обзор</a><a href="#components">Узлы</a><a href="#brief">Заявка на расчёт&nbsp; ↗</a></nav>
+<a href="../" class="report">← К замерам</a></header>
+<main>
+<section id="model">
+<div class="data">
+<span class="micro"><i></i>Серия РМ / модель 12,5</span>
+<h1>Мостовой <br>кран <em>РМ-12,5</em></h1>
+<p>Две балки для перемещения грузов вдоль цеха. Подберите пролёт и высоту подъёма под свой участок.</p>
+<a class="action" href="#brief">Выбрать параметры <b aria-hidden="true"></b></a>
+</div>
+<figure><picture><source type="image/webp" srcset="../assets/bridge-480.webp 480w, ../assets/bridge-800.webp 800w, ../assets/bridge-1280.webp 1280w, ../assets/bridge-1920.webp 1920w" sizes="(max-width: 800px) 100vw, (max-width: 1520px) 57vw, 832px"><img width="2048" height="1280" src="../assets/bridge.jpg" alt="Оранжевый двухбалочный мостовой кран с тележкой и подвеской" fetchpriority="high"></picture><figcaption><span>01 / 04</span><span>Общий вид</span></figcaption></figure>
+</section>
+<dl>
+<div><dt>Грузоподъёмность</dt><dd>12,5 <small>т</small></dd></div>
+<div><dt>Пролёт</dt><dd>12–24 <small>м</small></dd></div>
+<div><dt>Высота подъёма</dt><dd>6–18 <small>м</small></dd></div>
+<div><dt>Управление</dt><dd>Радиопульт</dd></div>
+</dl>
+<section id="components">
+<div class="heading"><h2>Узлы крана</h2><div id="filters" role="group" aria-label="Фильтр узлов"><button aria-pressed="true" data-filter="all">Все</button><button aria-pressed="false" data-filter="lift">Подъём</button><button aria-pressed="false" data-filter="move">Ход</button></div></div>
+<div class="parts">
+<article data-group="lift"><picture><source type="image/webp" srcset="../assets/drive-480.webp 480w, ../assets/drive-800.webp 800w" sizes="(max-width: 660px) 92vw, (max-width: 1520px) 30vw, 458px"><img width="1344" height="840" src="../assets/drive.jpg" alt="Привод и канатный барабан на тележке" loading="lazy" decoding="async"></picture><h3><span>02</span>Грузовая тележка</h3><p>Перемещает груз поперёк пролёта.</p></article>
+<article data-group="lift"><picture><source type="image/webp" srcset="../assets/block-480.webp 480w, ../assets/block-800.webp 800w" sizes="(max-width: 660px) 92vw, (max-width: 1520px) 30vw, 458px"><img width="1344" height="840" src="../assets/block.jpg" alt="Крюк и подвеска крупным планом" loading="lazy" decoding="async"></picture><h3><span>03</span>Крюковая подвеска</h3><p>Соединяет канатную систему со стропами.</p></article>
+<article data-group="move"><picture><source type="image/webp" srcset="../assets/bogie-480.webp 480w, ../assets/bogie-800.webp 800w" sizes="(max-width: 660px) 92vw, (max-width: 1520px) 30vw, 458px"><img width="1344" height="840" src="../assets/bogie.jpg" alt="Приводная колёсная пара концевой балки" loading="lazy" decoding="async"></picture><h3><span>04</span>Концевая балка</h3><p>Отвечает за движение моста вдоль цеха.</p></article>
+</div></section>
+<section id="brief"><div><span class="micro"><i></i>РМ-12,5 / 12,5 т</span><h2>Заявка на расчёт</h2><p>Сформируйте опросный лист и сохраните его на устройстве. Данные останутся у вас.</p></div>
+<form><div class="fields">
+<label>Пролёт, м<select id="span" required><option value="">Выберите</option><option>12</option><option>16</option><option>20</option><option>24</option></select></label>
+<label>Высота, м<select id="height" required><option value="">Выберите</option><option>6</option><option>12</option><option>18</option></select></label>
+</div><button class="action" type="submit">Сформировать лист <b aria-hidden="true"></b></button>
+<output aria-live="polite"></output><a id="download" download="rigel.txt" hidden>Скачать лист (.txt) ↓</a></form></section>
+</main>
+<footer><span>Демонстрационный каталог. Марка и параметры условны.</span><a href="../">Сравнение версий →</a></footer>
+</body></html>

@@ -1,0 +1,585 @@
+{
+  "profile": {
+    "formFactor": "mobile",
+    "throttlingMethod": "simulate",
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "screenEmulation": {
+      "mobile": true,
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75,
+      "disabled": false
+    },
+    "lighthouse": "13.8.0",
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36"
+  },
+  "medians": {
+    "before": {
+      "lcp_ms": 8478,
+      "fcp_ms": 904,
+      "cls": 0.0062,
+      "score": 76,
+      "bytes": 2187573,
+      "requests": 8
+    },
+    "after": {
+      "lcp_ms": 1278,
+      "fcp_ms": 753,
+      "cls": 0,
+      "score": 100,
+      "bytes": 238062,
+      "requests": 8
+    }
+  },
+  "runs": [
+    {
+      "pair": 1,
+      "version": "before",
+      "score": 76,
+      "lcp_ms": 8479,
+      "fcp_ms": 904,
+      "cls": 0.0062,
+      "bytes": 2187573,
+      "requests": 8,
+      "resources": [
+        {
+          "path": "/before/",
+          "bytes": 4329,
+          "status": 200
+        },
+        {
+          "path": "/assets/catalog.css",
+          "bytes": 6512,
+          "status": 200
+        },
+        {
+          "path": "/assets/catalog.js",
+          "bytes": 1885,
+          "status": 200
+        },
+        {
+          "path": "/assets/bridge.jpg",
+          "bytes": 770991,
+          "status": 200
+        },
+        {
+          "path": "/assets/drive.jpg",
+          "bytes": 542202,
+          "status": 200
+        },
+        {
+          "path": "/assets/block.jpg",
+          "bytes": 300566,
+          "status": 200
+        },
+        {
+          "path": "/assets/bogie.jpg",
+          "bytes": 473300,
+          "status": 200
+        },
+        {
+          "path": "/assets/Oswald_700Bold.ttf",
+          "bytes": 87788,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "pair": 1,
+      "version": "after",
+      "score": 100,
+      "lcp_ms": 1278,
+      "fcp_ms": 753,
+      "cls": 0,
+      "bytes": 238062,
+      "requests": 8,
+      "resources": [
+        {
+          "path": "/after/",
+          "bytes": 5441,
+          "status": 200
+        },
+        {
+          "path": "/assets/Oswald_700Bold.ttf",
+          "bytes": 87788,
+          "status": 200
+        },
+        {
+          "path": "/assets/catalog.css",
+          "bytes": 6512,
+          "status": 200
+        },
+        {
+          "path": "/assets/catalog.js",
+          "bytes": 1885,
+          "status": 200
+        },
+        {
+          "path": "/assets/bridge-800.webp",
+          "bytes": 24920,
+          "status": 200
+        },
+        {
+          "path": "/assets/drive-800.webp",
+          "bytes": 63496,
+          "status": 200
+        },
+        {
+          "path": "/assets/block-800.webp",
+          "bytes": 11690,
+          "status": 200
+        },
+        {
+          "path": "/assets/bogie-800.webp",
+          "bytes": 36330,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "pair": 2,
+      "version": "after",
+      "score": 100,
+      "lcp_ms": 1278,
+      "fcp_ms": 753,
+      "cls": 0,
+      "bytes": 238062,
+      "requests": 8,
+      "resources": [
+        {
+          "path": "/after/",
+          "bytes": 5441,
+          "status": 200
+        },
+        {
+          "path": "/assets/Oswald_700Bold.ttf",
+          "bytes": 87788,
+          "status": 200
+        },
+        {
+          "path": "/assets/catalog.css",
+          "bytes": 6512,
+          "status": 200
+        },
+        {
+          "path": "/assets/catalog.js",
+          "bytes": 1885,
+          "status": 200
+        },
+        {
+          "path": "/assets/bridge-800.webp",
+          "bytes": 24920,
+          "status": 200
+        },
+        {
+          "path": "/assets/drive-800.webp",
+          "bytes": 63496,
+          "status": 200
+        },
+        {
+          "path": "/assets/block-800.webp",
+          "bytes": 11690,
+          "status": 200
+        },
+        {
+          "path": "/assets/bogie-800.webp",
+          "bytes": 36330,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "pair": 2,
+      "version": "before",
+      "score": 76,
+      "lcp_ms": 8477,
+      "fcp_ms": 902,
+      "cls": 0.0062,
+      "bytes": 2187573,
+      "requests": 8,
+      "resources": [
+        {
+          "path": "/before/",
+          "bytes": 4329,
+          "status": 200
+        },
+        {
+          "path": "/assets/catalog.css",
+          "bytes": 6512,
+          "status": 200
+        },
+        {
+          "path": "/assets/catalog.js",
+          "bytes": 1885,
+          "status": 200
+        },
+        {
+          "path": "/assets/bridge.jpg",
+          "bytes": 770991,
+          "status": 200
+        },
+        {
+          "path": "/assets/drive.jpg",
+          "bytes": 542202,
+          "status": 200
+        },
+        {
+          "path": "/assets/block.jpg",
+          "bytes": 300566,
+          "status": 200
+        },
+        {
+          "path": "/assets/bogie.jpg",
+          "bytes": 473300,
+          "status": 200
+        },
+        {
+          "path": "/assets/Oswald_700Bold.ttf",
+          "bytes": 87788,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "pair": 3,
+      "version": "before",
+      "score": 76,
+      "lcp_ms": 8477,
+      "fcp_ms": 902,
+      "cls": 0.0062,
+      "bytes": 2187573,
+      "requests": 8,
+      "resources": [
+        {
+          "path": "/before/",
+          "bytes": 4329,
+          "status": 200
+        },
+        {
+          "path": "/assets/catalog.css",
+          "bytes": 6512,
+          "status": 200
+        },
+        {
+          "path": "/assets/catalog.js",
+          "bytes": 1885,
+          "status": 200
+        },
+        {
+          "path": "/assets/bridge.jpg",
+          "bytes": 770991,
+          "status": 200
+        },
+        {
+          "path": "/assets/drive.jpg",
+          "bytes": 542202,
+          "status": 200
+        },
+        {
+          "path": "/assets/block.jpg",
+          "bytes": 300566,
+          "status": 200
+        },
+        {
+          "path": "/assets/bogie.jpg",
+          "bytes": 473300,
+          "status": 200
+        },
+        {
+          "path": "/assets/Oswald_700Bold.ttf",
+          "bytes": 87788,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "pair": 3,
+      "version": "after",
+      "score": 100,
+      "lcp_ms": 1278,
+      "fcp_ms": 753,
+      "cls": 0,
+      "bytes": 238062,
+      "requests": 8,
+      "resources": [
+        {
+          "path": "/after/",
+          "bytes": 5441,
+          "status": 200
+        },
+        {
+          "path": "/assets/Oswald_700Bold.ttf",
+          "bytes": 87788,
+          "status": 200
+        },
+        {
+          "path": "/assets/catalog.css",
+          "bytes": 6512,
+          "status": 200
+        },
+        {
+          "path": "/assets/catalog.js",
+          "bytes": 1885,
+          "status": 200
+        },
+        {
+          "path": "/assets/bridge-800.webp",
+          "bytes": 24920,
+          "status": 200
+        },
+        {
+          "path": "/assets/drive-800.webp",
+          "bytes": 63496,
+          "status": 200
+        },
+        {
+          "path": "/assets/block-800.webp",
+          "bytes": 11690,
+          "status": 200
+        },
+        {
+          "path": "/assets/bogie-800.webp",
+          "bytes": 36330,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "pair": 4,
+      "version": "after",
+      "score": 100,
+      "lcp_ms": 1279,
+      "fcp_ms": 754,
+      "cls": 0,
+      "bytes": 238062,
+      "requests": 8,
+      "resources": [
+        {
+          "path": "/after/",
+          "bytes": 5441,
+          "status": 200
+        },
+        {
+          "path": "/assets/Oswald_700Bold.ttf",
+          "bytes": 87788,
+          "status": 200
+        },
+        {
+          "path": "/assets/catalog.css",
+          "bytes": 6512,
+          "status": 200
+        },
+        {
+          "path": "/assets/catalog.js",
+          "bytes": 1885,
+          "status": 200
+        },
+        {
+          "path": "/assets/bridge-800.webp",
+          "bytes": 24920,
+          "status": 200
+        },
+        {
+          "path": "/assets/drive-800.webp",
+          "bytes": 63496,
+          "status": 200
+        },
+        {
+          "path": "/assets/block-800.webp",
+          "bytes": 11690,
+          "status": 200
+        },
+        {
+          "path": "/assets/bogie-800.webp",
+          "bytes": 36330,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "pair": 4,
+      "version": "before",
+      "score": 76,
+      "lcp_ms": 8478,
+      "fcp_ms": 1064,
+      "cls": 0.0062,
+      "bytes": 2187573,
+      "requests": 8,
+      "resources": [
+        {
+          "path": "/before/",
+          "bytes": 4329,
+          "status": 200
+        },
+        {
+          "path": "/assets/catalog.css",
+          "bytes": 6512,
+          "status": 200
+        },
+        {
+          "path": "/assets/catalog.js",
+          "bytes": 1885,
+          "status": 200
+        },
+        {
+          "path": "/assets/bridge.jpg",
+          "bytes": 770991,
+          "status": 200
+        },
+        {
+          "path": "/assets/drive.jpg",
+          "bytes": 542202,
+          "status": 200
+        },
+        {
+          "path": "/assets/block.jpg",
+          "bytes": 300566,
+          "status": 200
+        },
+        {
+          "path": "/assets/bogie.jpg",
+          "bytes": 473300,
+          "status": 200
+        },
+        {
+          "path": "/assets/Oswald_700Bold.ttf",
+          "bytes": 87788,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "pair": 5,
+      "version": "before",
+      "score": 75,
+      "lcp_ms": 8483,
+      "fcp_ms": 968,
+      "cls": 0.0062,
+      "bytes": 2187573,
+      "requests": 8,
+      "resources": [
+        {
+          "path": "/before/",
+          "bytes": 4329,
+          "status": 200
+        },
+        {
+          "path": "/assets/catalog.css",
+          "bytes": 6512,
+          "status": 200
+        },
+        {
+          "path": "/assets/catalog.js",
+          "bytes": 1885,
+          "status": 200
+        },
+        {
+          "path": "/assets/bridge.jpg",
+          "bytes": 770991,
+          "status": 200
+        },
+        {
+          "path": "/assets/drive.jpg",
+          "bytes": 542202,
+          "status": 200
+        },
+        {
+          "path": "/assets/block.jpg",
+          "bytes": 300566,
+          "status": 200
+        },
+        {
+          "path": "/assets/bogie.jpg",
+          "bytes": 473300,
+          "status": 200
+        },
+        {
+          "path": "/assets/Oswald_700Bold.ttf",
+          "bytes": 87788,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "pair": 5,
+      "version": "after",
+      "score": 100,
+      "lcp_ms": 1278,
+      "fcp_ms": 753,
+      "cls": 0,
+      "bytes": 238062,
+      "requests": 8,
+      "resources": [
+        {
+          "path": "/after/",
+          "bytes": 5441,
+          "status": 200
+        },
+        {
+          "path": "/assets/Oswald_700Bold.ttf",
+          "bytes": 87788,
+          "status": 200
+        },
+        {
+          "path": "/assets/catalog.css",
+          "bytes": 6512,
+          "status": 200
+        },
+        {
+          "path": "/assets/catalog.js",
+          "bytes": 1885,
+          "status": 200
+        },
+        {
+          "path": "/assets/bridge-800.webp",
+          "bytes": 24920,
+          "status": 200
+        },
+        {
+          "path": "/assets/drive-800.webp",
+          "bytes": 63496,
+          "status": 200
+        },
+        {
+          "path": "/assets/block-800.webp",
+          "bytes": 11690,
+          "status": 200
+        },
+        {
+          "path": "/assets/bogie-800.webp",
+          "bytes": 36330,
+          "status": 200
+        }
+      ]
+    }
+  ],
+  "sha256": {
+    "assets/OFL.txt": "0fd731a904b729a4e02eaf5e8ebd06783edd9abe400e8882760160230675b652",
+    "assets/Oswald_700Bold.ttf": "21843a0ccca2e97030da1330961646510ed6e9b8bb39620974c1195b9803034a",
+    "assets/block-480.webp": "a6b7c6b6472d6e283ccde64b6bac4dc78254f65b0ee85b9134050ff86be70c6c",
+    "assets/block-800.webp": "d2a623ea78d0dfe7fefb9905a8b0839a1788dd9a4bdc208010f0cb6ec51521fa",
+    "assets/block.jpg": "98d07f38c82a69444f3db4f09f4df5ae2d66f58b5789e671f44212d779e2be00",
+    "assets/bogie-480.webp": "f811264b0121100e3b625cdf7d71bfb91a75b4a398fb698031aa80b6fbfb9838",
+    "assets/bogie-800.webp": "35ddd3ac51ce44319a3d230c400d5c6fd5218613a7d913e02a17ade7f39167c6",
+    "assets/bogie.jpg": "a9a436ccfd89715b0de85ebea63820af5171d9eace657205bb746cefa9575826",
+    "assets/bridge-1280.webp": "82713d56e0ffee4eb30b9e98ea6eb69f5ea8de80ca28872305fd7498cd84ddc9",
+    "assets/bridge-1920.webp": "911bb7387043d0118adb6224e5f243e8fc9a602b85581b83a01390597e8a4993",
+    "assets/bridge-480.webp": "7b45a85d2547656de5953dbd5b6f40ad93a47a746a8489bd5b6ae6c013ac7f1c",
+    "assets/bridge-800.webp": "2ba79f663110f9f8e28041019cbed5d1828c6cd0472a4cab965bb4a672f63edc",
+    "assets/bridge.jpg": "dc524efef80e2f2c874223c93b5e83f4d10cd617421bdbe73f7cab0275f7dafa",
+    "assets/catalog.css": "c40eb03f5b77d2f1a3d370d2796343102f1911a99b0adc5f0dd6979268867bc4",
+    "assets/catalog.js": "d627d047da69e03c0174d5aa415da1a293c1635f56e1e30b9ef695a63cebba66",
+    "assets/drive-480.webp": "510b931de8465821d02d669ba6a0c96da7ebdf7ce0145d33842e4ac5b766bcdb",
+    "assets/drive-800.webp": "8a30112624062b95745075bde378e7a0deb4bacc4a5f3ceb610cd90ed6fd047b",
+    "assets/drive.jpg": "25edce48ca853fa8dbeff68880c45d35ea6c8c13c49d8b888c652719f0360378",
+    "before/index.html": "658d165213aff0957e1e3170450269df7ad199ae70e8132a2724a3b7b1ad418c",
+    "after/index.html": "6751eac18d9970847571d3cd3e63e6b605a7fd9db71c39bf213f06e5c0639f6d"
+  }
+}
